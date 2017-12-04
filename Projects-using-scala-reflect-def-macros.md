@@ -1,0 +1,13 @@
+This is a community-maintained list of projects using scala-reflect macros.
+
+For each project, please try to include a brief explanation or link to details of
+- what the macro does
+- what `{blackbox,whitebox}.Context.*` APIs the macro uses
+
+## Projects using scala-reflect def macros
+- Airframe https://github.com/wvlet/airframe
+  - Airframe embeds source code location to logging, extracts class parameters, and generates codes for injecting classes.
+    For more details, see how Airframe uses Macros http://wvlet.org/airframe/docs/internals.html1
+- macwire implements compile-time dependency injection with Scala macros https://github.com/adamw/macwire2
+- Play JSON extracts type information (case class names and types for mapping JSON and case classes) https://github.com/playframework/play-json
+- Shapeless https://github.com/milessabin/shapeless (mostly whitebox macro usage)
