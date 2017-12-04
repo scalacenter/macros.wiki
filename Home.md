@@ -1,1 +1,1 @@
-Welcome to the macros wiki!
+Welcome to the macros wik
