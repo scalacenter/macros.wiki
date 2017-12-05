@@ -11,4 +11,5 @@ For each project, please try to include a brief explanation or link to details o
 - macwire implements compile-time dependency injection with Scala macros https://github.com/adamw/macwire2
 - Play JSON extracts type information (case class names and types for mapping JSON and case classes) https://github.com/playframework/play-json
 - Shapeless https://github.com/milessabin/shapeless (mostly whitebox macro usage)
+- singleton-ops https://github.com/fthomas/singleton-ops provides typelevel operations. The library heavily uses whitebox macros to create a new type from dependency between existing types. 
 - specs2 https://github.com/etorreborre/specs2 for string interpolation (to include positions), case class matchers, typecheck code, capture code.
