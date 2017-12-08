@@ -15,5 +15,5 @@ For each project, please try to include a brief explanation or link to details o
 - singleton-ops https://github.com/fthomas/singleton-ops provides typelevel operations. The library heavily uses whitebox macros to create a new type from dependency between existing types. 
 - specs2 https://github.com/etorreborre/specs2 for string interpolation (to include positions), case class matchers, typecheck code, capture code.
 - [sqlest](https://github.com/jhc-systems/sqlest) uses whitebox macros to return an object containing an apply method corresponding to the case class the user wishes to extract from an SQL result set.
-- [gopher](https:/https://github.com/rssh/scala-gopher) use blackbox macroses for organization of async function compositions and channel API.  
+- [gopher](https://github.com/rssh/scala-gopher) use blackbox macroses for organization of async function compositions and channel API.  
 - [scala-async](https://github.com/scala/scala-async)  ANF transform of scala code 
