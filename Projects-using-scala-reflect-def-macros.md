@@ -10,6 +10,7 @@ For each project, please try to include a brief explanation or link to details o
     For more details, see how Airframe uses Macros http://wvlet.org/airframe/docs/internals.html1
 - Emma https://github.com/emmalanguage/emma uses blackbox macros to translate fragments of Scala code (most importantly for-comprehensions) to optimized dataflows that run on distributed systems like Spark and Flink. It applies a lot of holistic tree transformations and relies on smart constructors for typed trees to preserve type information between phases.
 - macwire implements compile-time dependency injection with Scala macros https://github.com/adamw/macwire2
+- Magnolia https://github.com/propensive/magnolia uses a whitebox macro for type class derivation, i.e. to influence implicit search.
 - Play JSON extracts type information (case class names and types for mapping JSON and case classes) https://github.com/playframework/play-json
 - Shapeless https://github.com/milessabin/shapeless (mostly whitebox macro usage)
 - singleton-ops https://github.com/fthomas/singleton-ops provides typelevel operations. The library heavily uses whitebox macros to create a new type from dependency between existing types. 
