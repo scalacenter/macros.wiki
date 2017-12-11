@@ -17,4 +17,4 @@ For each project, please try to include a brief explanation or link to details o
 - [sqlest](https://github.com/jhc-systems/sqlest) uses whitebox macros to return an object containing an apply method corresponding to the case class the user wishes to extract from an SQL result set.
 - [gopher](https://github.com/rssh/scala-gopher) use blackbox macroses for organization of async function compositions and channel API.  
 - [scala-async](https://github.com/scala/scala-async)  ANF transform of scala code 
-- [feature](https://github.com/ThoughtWorksInc/feature.scala) use blackbox macroses for generating the instance of `Constructor` type class.
+- [feature.scala](https://github.com/ThoughtWorksInc/feature.scala) use blackbox macroses for generating the instance of `Constructor` type class.
