@@ -21,3 +21,4 @@ For each project, please try to include a brief explanation or link to details o
 - [feature.scala](https://github.com/ThoughtWorksInc/feature.scala) uses blackbox macros for generating the instance of `Constructor` type class.
 - [ThoughtWorks Each](https://github.com/ThoughtWorksInc/each) uses blackbox macros for converting native imperative syntax to scalaz's monadic expressions.
 - [Binding.scala](https://github.com/ThoughtWorksInc/Binding.scala) uses blackbox macros for creating data-binding expressions in `Binding { ... }` block.
+- [refined](https://github.com/fthomas/refined) uses blackbox macros to check if literal values conform to predicates at compile-time
