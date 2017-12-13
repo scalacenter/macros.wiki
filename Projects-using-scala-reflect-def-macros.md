@@ -22,3 +22,9 @@ For each project, please try to include a brief explanation or link to details o
 - [ThoughtWorks Each](https://github.com/ThoughtWorksInc/each) uses blackbox macros for converting native imperative syntax to scalaz's monadic expressions.
 - [Binding.scala](https://github.com/ThoughtWorksInc/Binding.scala) uses blackbox macros for creating data-binding expressions in `Binding { ... }` block.
 - [refined](https://github.com/fthomas/refined) uses blackbox macros to check if literal values conform to predicates at compile-time
+- [enumeratum](https://github.com/lloydmeta/enumeratum) uses a blackbox macro to generate a list of all subclasses of a sealed trait
+- [slick](https://github.com/slick/slick)
+- [scalatest](http://www.scalatest.org/) extensively uses macros:
+  * [Line numbers](https://github.com/scalatest/scalatest/blob/d40d278f2bb8e73431b942d87881fb6dbab75cb9/common-test/src/main/scala/org/scalatest/LineNumberMacro.scala) (whitebox?)
+  * [to test whether a piece of code compiles/not compiles](https://github.com/scalatest/scalatest/blob/d461f18d428fc35ddf6653a2ed83cc2db67d98f3/scalatest/src/main/scala/org/scalatest/CompileMacro.scala)
+  * [To turn an expressions like `assert(1 == 2)` into a human readable error](https://github.com/scalatest/scalatest/blob/4d785a085717444436fc5a1fa4736e9d2651a300/scalatest/src/main/scala/org/scalatest/AssertionsMacro.scala) like `assertion failed, 1 does not equal 2`
